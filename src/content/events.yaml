@@ -62,7 +62,7 @@
   url: https://ai.engineer/
   image: https://ai.engineer/og-image-ai-engineer.png
   start: 2027-06-29
-  end: 2027-07-02
+  end: 2027-07-01
   location: San Francisco, US
   topics: [ai-agents, llms]
 
@@ -119,6 +119,9 @@
   end: 2027-02-19
   location: London, UK
   topics: [ai-agents, llms, ai-infrastructure]
+  cfps:
+    - url: https://ai.engineer/europe/2027/cfp
+      deadline: 2026-12-31
 
 - slug: waicf-2027
   name: World AI Cannes Festival 2027
