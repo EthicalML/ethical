@@ -36,3 +36,10 @@ Newest first. Fold a rule into the step or brief where it applies once it has he
 - **The gh account matters.** The active `gh` login can be the work account, which cannot create PRs on EthicalML; use the personal token for this repo.
 - **Medium blocks fetches, its RSS feed does not.** The feed carries the full text and the figure URLs (miro.medium.com), fetched at full width.
 - Cost per worker was about 17 minutes for the first build and 4-15 minutes per round. Don't quote costs to the owner unless asked.
+
+## Issue 415 (2026-11-29)
+
+- **Issue reel only, straight to render.** The owner asked for just the issue reel and no gallery: one direction (0d, motion-max kinetic type, the 412 winner) with the approved-style caption script appended to the brief by hand, because `briefs.py` does not carry the script lines from `directions.md` into the brief. The worker took 14 minutes; export 18 s.
+- **`selections.json` keys are topic numbers** (`{"0": "415-0d", "audio": {"0": "m1"}}`), not topic directory names: `export.py` sorts them with `int()`.
+- **`export.py` skips the post copy when `tmp/issue-<N>/posts/0-issue/` does not exist** (it only exists after `fetch-images --apply`), so create it and encode the Buffer copy by hand.
+- **The motion-reel venv lost its Playwright Chromium**, which `logos.py` contact sheets and the workers need: `<venv>/bin/python -m playwright install chromium`.
