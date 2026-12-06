@@ -2,6 +2,13 @@
 
 Newest first. Fold a rule into the step or brief where it applies once it has held; keep here why it exists.
 
+## Issue 416 (2026-12-06)
+
+- **Story reels explain the article on their own.** The owner wants each story reel to stand on its own feet: someone who only watches it understands what was released or found and why it matters, starting with the opening title. Motion stays, but the script carries a complete explanation rather than a string of phrases.
+- **The five-room 3D fly-through won the issue reel first time** ("really good", no revision round): one three.js corridor with a room per story, each lit in its brand colour, each logo extruded from its SVG path and clipped into solid pieces that act out the story, whip pans and fog push-throughs between rooms, a crane over the set to the end card. 18 states, 4 transition kinds, 27 s at 124 bpm, 17 minutes of worker time. Use it as the default skeleton for the issue reel.
+- **Issue reel opening: back to the 413 shape.** The owner did not like the 414 and 415 openings (a story finding in the title card) and preferred the 413 one: the issue brand plus a hook, fully formed at t=0. Keep adding impressive 3D components and camera moves.
+- **Paper stories: the paper itself, highlighted.** For a story whose source is a paper, the owner wants the paper shown as it is, with subtle highlighter-style animations marking the key lines, in the style of this LinkedIn post: https://www.linkedin.com/posts/ashishpatel2604_new-meta-paper-finds-that-for-llm-program-share-7535326163213185024-9RhS/ (not used in 416: no paper story).
+
 ## Issue 411 (2026-11-01)
 
 - **Story reels are about the source, not the Institute.** The worker brief told every story reel to end on the "ethical.institute" wordmark, so all four 411 story reels closed on the Institute logo and URL although each one promotes a third-party article. Story end cards now carry the source's own mark and name; only the issue reel (topic 0) carries the Institute logo, the subscriber line and the URL.
