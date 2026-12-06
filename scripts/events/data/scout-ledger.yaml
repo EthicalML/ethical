@@ -109,10 +109,10 @@ scouted:
     note: on origin/master (world-summit-ai-europe-2027) as of 2026-10-24
   - name: WeAreDevelopers World Congress Berlin
     url: https://www.wearedevelopers.com/world-congress
-    checked: 2026-09-06
+    checked: 2026-12-05
     status: tracked
-    next_edition: 2027-07-14 to 2027-07-16, Berlin, DE - confirmed on the organiser site
-    cfp: official call closed; late submissions reviewed on a rolling basis until slots fill (https://www.wearedevelopers.com/world-congress/call-for-speakers)
+    next_edition: 2027-07-14 to 2027-07-16, Berlin, DE - reconfirmed on the organiser site 2026-12-05
+    cfp: not open yet for 2027 - call-for-speakers page reads "The call for speakers for the 2027 edition will open soon" (2026-12-05); the stale 2026 Sessionize cfps row was removed from events.yaml in issue 416 (owner-approved 2026-12-06); add the 2027 call when it opens
     note: proposed into events.yaml on 2026-09-06
   - name: QCon London
     url: https://qconlondon.com/
@@ -131,7 +131,8 @@ scouted:
   - name: GITEX AI Europe Berlin
     url: https://www.gitexeurope.com/
     checked: 2026-11-28
-    status: tracked
+    status: rejected
+    reason: off the watchlist (removal recommended in the issue-415 report); 2027 Berlin edition reported cancelled - revisit only if a Berlin edition is announced again
     next_edition: 2027 Berlin edition reported CANCELLED - Computerwoche (2026-07-03, citing Berliner Morgenpost) says Kaoun International ended its Messe Berlin contract and dropped the 2027 Berlin edition, shifting to GITEX AI Italy (Rome, late April 2027) and GITEX AI Serbia (Belgrade, ~late May 2027); no organiser statement found, berlin.de lists date "not yet known" (2026-11-28); watchlist removal recommended in the issue-415 report. Earlier, one aggregator now projects 2027-06-29 to 2027-06-30 at Messe Berlin "from previous editions", others say TBD - unverified; the 2026 edition ran 2026-06-30 to 2026-07-01
     cfp: n/a (expo speaking slots, sales-led)
   - name: WAICF Cannes
@@ -194,12 +195,12 @@ scouted:
     owner: speaking at the 2026 edition - becomes a talks entry in events.yaml, title pending (2026-08-16)
   - name: Cloud Native AI Summit Europe
     url: https://sessionize.com/cloud-native-summit-europe-2026/
-    checked: 2026-09-19
+    checked: 2026-12-05
     status: tracked
     tier: cfp-track
-    next_edition: 2026-12-02 to 2026-12-03, CNIT Forest, Paris, FR
-    cfp: closed - the 2026-09-18 deadline has now passed (2026-09-19); next window is the 2027 edition
-    owner: skipped 2026-08-16 - do not re-propose this edition
+    next_edition: the 2026 edition (Paris, early December 2026) has passed; no 2027 Europe edition found (search 2026-12-05)
+    cfp: not open - no 2027 call found
+    owner: skipped the 2026 edition (2026-08-16)
   - name: Accelerate Tomorrow AI Summit Berlin
     url: https://www.acceleratetomorrow.com/
     checked: 2026-09-27
@@ -223,10 +224,11 @@ scouted:
     cfp: none published - the 2026 call ran on Sessionize, so expect the same channel
   - name: PyCon DE & PyData
     url: https://2027.pycon.de/
-    checked: 2026-10-31
+    checked: 2026-12-05
     status: tracked
     tier: cfp-track
     next_edition: 2027-04-20 to 2027-04-22 (masterclasses 04-19, sprints 04-23 to 04-24), HCC Heidelberg, DE
+    checked_note: reconfirmed 2026-12-05 - organiser page still reads "Submit by 20 December 2026"; flagged as closing in 15 days in the issue-416 report
     cfp: opens 2026-11-04, closes 2026-12-20 - organiser key dates "4 Nov - 20 Dec 2026 Call for Proposals"; accepted talks announced 2027-02-10 (https://pycon.de/, reconfirmed 2026-10-31); flagged in the issue-410 report and as opening this week in the issue-411 report
   - name: EuroPython
     url: https://europython.eu/
@@ -237,10 +239,10 @@ scouted:
     cfp: not open yet
   - name: NDC London
     url: https://ndclondon.com/
-    checked: 2026-09-06
+    checked: 2026-12-05
     status: tracked
     tier: cfp-track
-    next_edition: 2027-01-25 to 2027-01-29, Queen Elizabeth II Centre, London, UK
+    next_edition: 2027-01-25 to 2027-01-29, Queen Elizabeth II Centre, London, UK - reconfirmed via the Sessionize call page 2026-12-05
     cfp: closed - the 2027 call ended 2026-08-30 23:59 CET; next window is the 2028 edition
   - name: Devoxx Belgium
     url: https://devoxx.be/
@@ -252,6 +254,21 @@ scouted:
     owner: not interested (2026-08-16)
 
   # One-off candidates.
+  - name: AI fokus 2027 (Stockholm)
+    url: https://sessionize.com/ai-fokus-2027/
+    checked: 2026-12-05
+    status: rejected
+    reason: Stockholm, 2027-05-17 to 2027-05-18, CFP to 2026-12-18 (search snippet of the Sessionize listing); regional developer AI-tools conference outside the priority hubs
+  - name: Synapse AI Summit 2027 (Helsinki)
+    url: https://sessionize.com/synapseaisummit27/
+    checked: 2026-12-05
+    status: rejected
+    reason: Helsinki, 2027-05-17 to 2027-05-18 (search snippet), first edition, no scale published; outside the priority hubs
+  - name: Azure AI Connect 2027
+    url: https://sessionize.com/azure-ai-connect-2027
+    checked: 2026-12-05
+    status: rejected
+    reason: online, 2027-03-02 to 2027-03-05, CFP to 2027-01-31 (search snippet); single-vendor-platform community event
   - name: FastAPI Conf
     url: https://fastapiconf.com/
     checked: 2026-10-31
@@ -557,8 +574,9 @@ scouted:
     reason: training conference format; the 2027 Amsterdam edition (19-23 April) resurfaced this run and does not change the assessment
   - name: data:unplugged Münster
     url: https://www.data-unplugged.de/
-    checked: 2026-09-06
+    checked: 2026-12-05
     status: watching
+    checked_note: rechecked 2026-12-05 - organiser page confirms "13. & 14. April 2027", Münster; no speaker call, only early named speakers
     reason: fourth edition announced for April 2027 in Münster with a self-reported ~17,000 participants, 6 stages and 350+ speakers; still celebrity-skewed German headliners, so tier remains unclear
   - name: AI Summit Barcelona
     url: https://aisummitbarcelona.com/
