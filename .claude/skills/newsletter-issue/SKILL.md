@@ -124,6 +124,8 @@ The rule behind it generalises. When your own check contradicts what the owner w
 
 Each article is posted to social separately, as an image post: the section prose exactly as published, the source link on the last line, and a picture that is the post rather than a preview attached to it. This step gathers the picture candidates.
 
+The link line always carries a label saying what the reader lands on: `Post: <url>` for a blog post, `Paper: <url>` for a paper, `Video: <url>`, `Repo: <url>`. The script pre-fills it from the URL. When an article has a second destination worth having, most often the paper behind a lab's blog post, add it as its own labelled line under the first; do this only where it helps the reader, not as a habit. The `Short:` fence carries the same labelled link, and its 280 counts the label too.
+
 ```
 node scripts/newsletter/fetch-images.mjs --issue <N>
 ```

@@ -42,9 +42,7 @@
   end: 2027-07-16
   location: Berlin, DE
   topics: [general-tech, llms]
-  cfps:
-    - url: https://sessionize.com/wearedevelopers-world-congress-2026-europe/
-      # no deadline: the official call has closed, late submissions are rolling
+  # 2027 call for speakers not open yet (checked 2026-12-06); the scout watches for it
 
 - slug: raise-summit-2027
   name: RAISE Summit 2027
