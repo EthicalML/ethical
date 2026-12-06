@@ -110,6 +110,20 @@ function readArticles(source) {
   return articles;
 }
 
+// Every post ends on its link, labelled with what the reader lands on ("Post: ", "Paper: "),
+// because a bare URL on LinkedIn or X gives no hint of whether it is a blog post, a paper or
+// a video. Extra labelled links (a paper behind a blog post) are added by hand in the
+// review document, only where they help.
+export function linkLine(url) {
+  const { hostname, pathname } = new URL(url);
+  const host = hostname.replace(/^www\./, '');
+  let label = 'Post';
+  if (/(^|\.)(arxiv\.org|openreview\.net)$/.test(host) || /\.pdf$/i.test(pathname)) label = 'Paper';
+  else if (/(^|\.)(youtube\.com|youtu\.be|vimeo\.com)$/.test(host)) label = 'Video';
+  else if (host === 'github.com') label = 'Repo';
+  return `${label}: ${url}`;
+}
+
 // X allows 280 characters and Bluesky 300, so the whole section never fits either. The
 // opening sentence is what the author shortens to by hand, and it is written as a hook
 // anyway, so it is the right pre-fill. No programmatic cropping: a short over the cap is
@@ -408,7 +422,7 @@ function reviewDocument(issue, results) {
     '- a path or URL of your own;',
     '- `skip`, to post that one without an image.',
     '',
-    '`Text:` is the post itself, pre-filled with the section as published and the link on the last line. Edit inside the fence; what is there at apply time is what gets posted.',
+    '`Text:` is the post itself, pre-filled with the section as published and the labelled link (`Post: `, `Paper: `) on the last line. Edit inside the fence; what is there at apply time is what gets posted.',
     '',
     'Then run `node scripts/newsletter/fetch-images.mjs --apply` to lay out the posts.',
     '',
@@ -423,9 +437,9 @@ function reviewDocument(issue, results) {
     out.push(`Choice: ${result.keptChoice ?? ''}`, '');
     // Fenced rather than quoted: it round-trips whitespace exactly and nothing inside it is
     // read as markdown, so an edit means what it says.
-    const text = result.keptText || `${result.prose}\n\n${result.url}`;
+    const text = result.keptText || `${result.prose}\n\n${linkLine(result.url)}`;
     out.push('Text:', '', '```', text, '```', '');
-    const short = result.keptShort || `${result.short}\n\n${result.url}`;
+    const short = result.keptShort || `${result.short}\n\n${linkLine(result.url)}`;
     out.push(`Short: (X and Bluesky, ${short.length} chars)`, '', '```', short, '```', '');
     if (!result.candidates.length) {
       out.push('No candidate survived. Paste a path on the choice line, or write `gif`.', '');
@@ -498,14 +512,14 @@ async function applyChoices(articles, { imagesDir, postsDir }) {
     mkdirSync(dir, { recursive: true });
     // The document wins over the issue. It was pre-filled from the issue and may since have
     // been edited, and re-deriving here would throw those edits away on every re-run.
-    const text = entry?.text?.trim() || `${article.prose}\n\n${article.url}`;
+    const text = entry?.text?.trim() || `${article.prose}\n\n${linkLine(article.url)}`;
     writeFileSync(path.join(dir, 'post.txt'), `${text}\n`);
     // The short cut is a separate file rather than a section of the same one, because the
     // two go to different channels and each is uploaded whole. An empty Short fence is not
     // an error: it means "derive from the post", taking the first line of the EDITED text
     // (the owner splits posts by lines, so the first line is the hook) rather than the
     // issue prose an owner edit has since replaced.
-    const short = entry?.short?.trim() || `${firstLine(text)}\n\n${article.url}`;
+    const short = entry?.short?.trim() || `${firstLine(text)}\n\n${linkLine(article.url)}`;
     writeFileSync(path.join(dir, 'post-short.txt'), `${short}\n`);
     if (short.length > 280) {
       pending.push(`${slug}: short text is ${short.length} chars, over X's 280`);
