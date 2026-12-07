@@ -16,8 +16,8 @@
  *
  * Media has to be somewhere Buffer can fetch it. Its API takes a URL, never an upload, and
  * fetches at publish time rather than at creation, which can be days later, so a local file
- * and a signed URL are both useless. The asset is pushed to an orphan branch of this
- * repository and served through jsDelivr: raw.githubusercontent.com answers
+ * and a signed URL are both useless. Each asset is pushed as its own tagged single-file commit
+ * of this repository and served through jsDelivr: raw.githubusercontent.com answers
  * `application/octet-stream` with `nosniff`, which is not a video as far as a consumer is
  * concerned, while jsDelivr serves the same bytes as `video/mp4`. Nothing goes on master and
  * nothing is deployed to the site.
@@ -104,11 +104,15 @@ async function channels() {
 }
 
 /**
- * Push one file to the asset branch and return the URL Buffer should fetch.
+ * Publish one file and return the URL Buffer should fetch.
  *
- * `gh` rather than git: this runs from a worktree, and creating commits on an unrelated
- * branch through the local repository would mean touching a checkout that has nothing to do
- * with the branch being written.
+ * jsDelivr serves a GitHub ref as a package and refuses any package over 50 MB, so one shared
+ * asset branch broke as soon as a week's five reels (about 90 MB) landed on it. Each file now
+ * gets its own parentless commit holding only that file, pinned by a tag, so every package
+ * is a single file and a tag is immutable, which jsDelivr caches for good.
+ *
+ * `gh` rather than git: this runs from a worktree, and creating commits through the local
+ * repository would mean touching a checkout that has nothing to do with the assets.
  */
 function publishAsset(file, destination) {
   const token = execFileSync('gh', ['auth', 'token', '--user', 'axsaucedo'], {
@@ -117,43 +121,29 @@ function publishAsset(file, destination) {
   const env = { ...process.env, GH_TOKEN: token };
   const api = (args, options = {}) =>
     execFileSync('gh', ['api', ...args], { encoding: 'utf8', env, ...options });
-
-  try {
-    api([`repos/${repo}/branches/${assetBranch}`], { stdio: 'pipe' });
-  } catch {
-    const sha = JSON.parse(api([`repos/${repo}/git/refs/heads/master`])).object.sha;
-    api([
-      '-X',
-      'POST',
-      `repos/${repo}/git/refs`,
-      '-f',
-      `ref=refs/heads/${assetBranch}`,
-      '-f',
-      `sha=${sha}`,
-    ]);
-  }
-
-  let sha = '';
-  try {
-    sha = JSON.parse(
-      api([`repos/${repo}/contents/${destination}?ref=${assetBranch}`], { stdio: 'pipe' }),
-    ).sha;
-  } catch {
-    // Not there yet, which is the normal case for a new issue.
-  }
-
   const payload = path.join(root, 'tmp', 'buffer-upload.json');
-  writeFileSync(
-    payload,
-    JSON.stringify({
-      message: `chore(assets): ${destination}`,
-      content: readFileSync(file).toString('base64'),
-      branch: assetBranch,
-      ...(sha ? { sha } : {}),
-    }),
-  );
-  api(['-X', 'PUT', `repos/${repo}/contents/${destination}`, '--input', payload]);
-  return `https://cdn.jsdelivr.net/gh/${repo}@${assetBranch}/${destination}`;
+  const post = (endpoint, body) => {
+    writeFileSync(payload, JSON.stringify(body));
+    return JSON.parse(api(['-X', 'POST', `repos/${repo}/${endpoint}`, '--input', payload]));
+  };
+
+  const blob = post('git/blobs', {
+    content: readFileSync(file).toString('base64'),
+    encoding: 'base64',
+  }).sha;
+  const tree = post('git/trees', {
+    tree: [{ path: destination, mode: '100644', type: 'blob', sha: blob }],
+  }).sha;
+  const commit = post('git/commits', { message: `chore(assets): ${destination}`, tree }).sha;
+  const tag = `${assetBranch}-${destination.replace(/[^A-Za-z0-9]+/g, '-')}`.slice(0, 120);
+  try {
+    post('git/refs', { ref: `refs/tags/${tag}`, sha: commit });
+  } catch {
+    // A re-run of the same post: move the tag to the new upload.
+    writeFileSync(payload, JSON.stringify({ sha: commit, force: true }));
+    api(['-X', 'PATCH', `repos/${repo}/git/refs/tags/${tag}`, '--input', payload]);
+  }
+  return `https://cdn.jsdelivr.net/gh/${repo}@${tag}/${destination}`;
 }
 
 const videoExtensions = new Set(['.mp4', '.mov', '.webm']);
