@@ -42,3 +42,7 @@ The former `/keynote/` address redirects to `/keynotes/signals-2026/`. Both talk
 ## eTail Germany Connect 2026
 
 `public/keynotes/etail-2026/index.html` is the opening keynote of eTail Germany Connect 2026 in Berlin (14 Oct 2026), "Winning with Agentic Commerce": 31 stops in one self-contained HTML file with no external requests. Editable source is `~/Programming/agentic/etail-conf` (private); the file is a copy of its built `unified/index.html` with the title and sharing metadata replaced, and the PaaS film removed (`const PAAS = false;` and the reel iframe's `create()` made a no-op), so `unified/reel/` is not shipped. To update, rebuild there with `make build-unified` and reapply those three edits.
+
+## JUCC 2026
+
+`public/keynotes/jucc-2026/index.html` is the opening talk of the workshop "Cómo regular la IA" at JUCC 2026 (Udelar, Montevideo, 11 Dec 2026), "Cómo Europa regula a la AI: de los datos a los agentes": 16 stops in Spanish, in one self-contained HTML file with no external requests. Editable source is the public repo https://github.com/axsaucedo/jucc-2026-ai-policy (`reel/`, three.js with its own engine code, MIT dependencies only; credits in its `CREDITS.md`). The file is a copy of its built `reel/dist/index.html` with the title and sharing metadata replaced; `preview.jpg` is the first stop at 1200 by 675. To update, rebuild there with `make thumbs` and reapply those two edits. Keys: Right, Space or click to advance, Left to go back, F for full screen, N for notes, P for the presenter window.
