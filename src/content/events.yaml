@@ -131,6 +131,20 @@
   location: Cannes, FR
   topics: [general-tech, ai-policy]
 
+- slug: jucc-2026
+  name: JUCC 2026 - Uruguayan Conference on Computer Science
+  series: jucc
+  url: https://www.fing.edu.uy/inco/eventos/jucc/en/
+  start: 2026-12-08
+  end: 2026-12-11
+  location: Montevideo, UY
+  topics: [ai-policy, llms, research]
+  talks:
+    - title: "Cómo Europa regula a la AI: de los datos a los agentes"
+      track: "Workshop: Cómo regular la IA"
+      url: https://ethical.institute/keynotes/jucc-2026/
+      context: Opening talk of the workshop on AI policy in Uruguay and other countries, online, in Spanish.
+
 - slug: mlops-world-2026
   name: MLOps World 2026
   series: mlops-world
