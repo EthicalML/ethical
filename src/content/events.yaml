@@ -140,8 +140,8 @@
   location: Montevideo, UY
   topics: [ai-policy, llms, research]
   talks:
-    - title: "Cómo Europa regula a la AI: de los datos a los agentes"
-      track: "Workshop: Cómo regular la IA"
+    - title: 'Cómo Europa regula a la AI: de los datos a los agentes'
+      track: 'Workshop: Cómo regular la IA'
       url: https://ethical.institute/keynotes/jucc-2026/
       context: Opening talk of the workshop on AI policy in Uruguay and other countries, online, in Spanish.
 
