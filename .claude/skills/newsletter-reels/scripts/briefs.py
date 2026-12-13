@@ -3,7 +3,8 @@
 
 usage: briefs.py <N> [--only <n><letter>...] [--force]
 Topic 0 (the issue reel) gets briefs/issue-reel.md appended and the 1920x1080 format; the stories stay 1080x1350.
-Directions whose name carries "(motion-max" get briefs/motion-max.md appended (the experiment arm).
+Directions whose name carries "(motion-max" get briefs/motion-max.md appended.
+Any other text under a topic heading (palette, fact rules, the caption script) is carried into every brief of that topic.
 """
 
 import argparse
@@ -19,13 +20,19 @@ ITEM = re.compile(r"^- (?:\[PICKED\] )?\*\*(\d)([a-z]) (.+?)\*\*\s*(.*)$")
 
 
 def parse(text: str):
-    topics, items = {}, []
+    topics, items, notes, current = {}, [], {}, None
     for line in text.splitlines():
         if m := TOPIC.match(line):
-            topics[m.group(1)] = (f"{m.group(1)}-{m.group(2)}", m.group(3) or "")
+            current = m.group(1)
+            topics[current] = (f"{m.group(1)}-{m.group(2)}", m.group(3) or "")
+            notes[current] = []
         elif m := ITEM.match(line):
             items.append((m.group(1), m.group(2), m.group(3), m.group(4)))
-    return topics, items
+        elif line.startswith("#"):
+            current = None
+        elif current is not None:
+            notes[current].append(line)
+    return topics, items, {n: "\n".join(lines).strip() for n, lines in notes.items()}
 
 
 def main() -> None:
@@ -38,7 +45,7 @@ def main() -> None:
     directions = root / "directions.md"
     if not directions.exists():
         sys.exit(f"missing {directions}: write the directions first (SKILL.md step 2)")
-    topics, items = parse(directions.read_text())
+    topics, items, notes = parse(directions.read_text())
     if not items:
         sys.exit(f"no directions found in {directions}: expected lines like '- **1a Name (capability):** mechanism'")
     worker = (SKILL / "briefs" / "worker.md").read_text()
@@ -61,6 +68,8 @@ def main() -> None:
             print(f"skip {path.name} (exists; --force to overwrite)")
             continue
         direction = (f"Topic palette: {palette}\n" if palette else "") + f"**{name}**{(' ' + rest) if rest else ''}"
+        if notes.get(n):
+            direction += f"\n\n{notes[n]}"
         text = worker
         if n == "0":
             text = text.replace("--format 1080x1350", "--format 1920x1080") + issue_extra
