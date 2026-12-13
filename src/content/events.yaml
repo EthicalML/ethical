@@ -95,6 +95,19 @@
   location: London, UK
   topics: [general-tech, ai-infrastructure, llms]
 
+- slug: pytorch-conference-europe-2027
+  name: PyTorch Conference Europe 2027
+  series: pytorch-conference-europe
+  url: https://events.linuxfoundation.org/pytorch-conference-europe/
+  image: https://events.linuxfoundation.org/wp-content/uploads/2026/11/pytorch-eu-27-Social-Snackable.jpg
+  start: 2027-04-08
+  end: 2027-04-09
+  location: Amsterdam, NL
+  topics: [ai-infrastructure, llms, mlops]
+  cfps:
+    - url: https://sessionize.com/pytorch-conference-europe-2027
+      deadline: 2027-01-10
+
 - slug: kubecon-cloudnativecon-europe-2027
   name: KubeCon + CloudNativeCon Europe 2027
   series: kubecon-cloudnativecon-europe
