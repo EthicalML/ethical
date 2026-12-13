@@ -2,6 +2,13 @@
 
 Newest first. Fold a rule into the step or brief where it applies once it has held; keep here why it exists.
 
+## Issue 417 (2026-12-13)
+
+- **One reel per topic, always.** The owner asked for the issue reel and got five directions, because the skill still said five per topic and ran the base vs motion-max experiment; he had already asked for one video per story on 411. The skill now builds one reel per topic, six in all, and several directions only when he asks for options. The experiment is closed: every reel follows the high-motion guidance (a camera that keeps moving, solid moving pieces, 3D), with the `motion-max` tag on every direction.
+- **`briefs.py` drops everything in a topic except the direction line.** The palette, the "one fact per story" rule and the note that EDF has no logo asset were written under the topic heading in `directions.md` and none of it reached the briefs; it was appended to each rendered brief by hand before the launch.
+- **`fetch-images.mjs` has no `--help`.** Any unknown flag runs the full fetch and regenerates `posts.md`, which wiped the hand-fetched Medium picture entries and the cropped shorts.
+- **A company site is a poor logo source.** `logos.py --site` on edf.fr returned ten interface icons and no logo; EDF was set in type.
+
 ## Issue 416 (2026-12-06)
 
 - **Story reels explain the article on their own.** The owner wants each story reel to stand on its own feet: someone who only watches it understands what was released or found and why it matters, starting with the opening title. Motion stays, but the script carries a complete explanation rather than a string of phrases.
