@@ -42,7 +42,9 @@
   end: 2027-07-16
   location: Berlin, DE
   topics: [general-tech, llms]
-  # 2027 call for speakers not open yet (checked 2026-12-06); the scout watches for it
+  cfps:
+    - url: https://sessionize.com/wearedevelopers-world-congress-2027-eu/
+      deadline: 2027-02-28
 
 - slug: raise-summit-2027
   name: RAISE Summit 2027
@@ -143,6 +145,10 @@
   end: 2027-02-11
   location: Cannes, FR
   topics: [general-tech, ai-policy]
+  cfps:
+    - track: Data Excellence stage
+      url: https://waicf.com/conference-speakers/call-for-papers/
+      # no deadline published (checked 2026-12-19)
 
 - slug: jucc-2026
   name: JUCC 2026 - Uruguayan Conference on Computer Science
