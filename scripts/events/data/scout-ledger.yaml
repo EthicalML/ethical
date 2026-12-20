@@ -41,7 +41,7 @@ watchlist:
     - name: MLOps World
       note: US, unique flagship in the MLOps niche - standing exception; moved Austin to SF
     - name: PyTorch Conference Europe
-      note: Linux Foundation / PyTorch Foundation; first edition Paris Apr 2026, full AI-infra stack; watch for 2027
+      note: Linux Foundation / PyTorch Foundation; first edition Paris Apr 2026, full AI-infra stack; 2027 edition (Amsterdam, 8-9 April) is in events.yaml, session CFP closes 2027-01-10
   cfp-track:
     - name: IASEAI '27
       note: International Association for Safe and Ethical AI, UNESCO House Paris, 2027-02-09 to 02-12 (unverified, site JS-only); academic/policy, submissions-based
@@ -51,8 +51,8 @@ watchlist:
       note: ~300 curated seats, German-ecosystem lineup; attend because Berlin
     - name: Accelerate Tomorrow AI Summit Berlin
       note: credible corporate speakers, one edition run; revisit tier after 2027
-    - name: AI Coding Summit Berlin
-      note: GitNation, mid-scale, right practitioner audience
+    - name: AI Coding Summit (GitNation, Europe)
+      note: GitNation, mid-scale, right practitioner audience; the 2027 European edition is Amsterdam (2027-05-20 to 05-24), not Berlin
     - name: ContainerDays Hamburg
       note: ~500-700, platform-engineering audience
     - name: code.talks Hamburg
@@ -208,7 +208,7 @@ scouted:
     tier: cfp-track
     next_edition: 2027-06-15 to 2027-06-16, Berlin, DE - reconfirmed on the organiser site 2026-12-19 ("Berlin | 15-16 June 2027"); Estrel venue from the 2026-09-27 check, not restated on the homepage
     cfp: rolling - a "Become a Speaker" form is live, no published deadline
-  - name: AI Coding Summit Berlin
+  - name: AI Coding Summit (GitNation, Europe)
     url: https://gitnation.com/events/ai-developer-conferences
     checked: 2026-12-19
     status: tracked
