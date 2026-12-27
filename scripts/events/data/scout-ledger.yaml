@@ -94,17 +94,17 @@ scouted:
     note: proposed into events.yaml on 2026-09-19 (issue-405 report)
   - name: AI Engineer Europe
     url: https://ai.engineer/europe/2027
-    checked: 2026-12-19
+    checked: 2026-12-26
     status: tracked
     next_edition: 2027-02-17 to 2027-02-19, ExCeL London, UK - confirmed on the organiser's /europe/2027 page (workshops Wed, keynotes and tracks Thu-Fri)
-    cfp: OPEN, deadline 2026-12-31 23:59 Pacific - reconfirmed unchanged 2026-12-19, no extension (12 days out; flagged in the issue-418 report, after the 18-day reminder in the issue-417 report); cfps row is on origin/master. Organiser page (2026-11-28) states "The published deadline is December 31, 2026 at 11:59 PM Pacific"; cfps row with this deadline proposed in the issue-415 report. History - organiser page (2026-11-07) said "The Call for Speakers is open. Multiple submissions are welcome"; "Submit a Talk" is https://ai.engineer/europe/2027/cfp, which redirects to a Sessionboard form that returns 403 to automated fetches, so no deadline is verified; under four months to the event, so a short window is likely (inference). Flagged to the owner in the issue-412 report; rechecked 2026-11-14 and 2026-11-22 - organiser page still reads "The Call for Speakers is open. Multiple submissions are welcome" with no closing date, and search surfaces none (only the 2026 edition's 27 Feb extended deadline)
+    cfp: OPEN, closes 2026-12-31 23:59 Pacific - reconfirmed 2026-12-26 on the organiser page ("The published deadline is December 31, 2026 at 11:59 PM Pacific"), no extension; flagged URGENT (5 days) in the issue-419 report; cfps row is on origin/master
     note: on origin/master (ai-engineer-europe-2027) as of 2026-10-24
     owner: keen to submit - flag the week the CFP opens (2026-08-16)
   - name: World Summit AI Amsterdam
     url: https://worldsummit.ai/
-    checked: 2026-10-11
+    checked: 2026-12-26
     status: tracked
-    next_edition: 2027-10-06 to 2027-10-07, Taets Art & Event Park, Amsterdam, NL - confirmed on the organiser site; the 2026 edition (7-8 Oct) has passed
+    next_edition: 2027-10-06 to 2027-10-07, Taets Art & Event Park, Amsterdam, NL - reconfirmed on the organiser site 2026-12-26
     cfp: n/a (curated) - no speaker submission process on the site
     note: on origin/master (world-summit-ai-europe-2027) as of 2026-10-24
   - name: WeAreDevelopers World Congress Berlin
@@ -158,16 +158,16 @@ scouted:
     note: proposed into events.yaml on 2026-09-27 (issue-406 report)
   - name: AI Engineer World's Fair
     url: https://www.ai.engineer/worldsfair/2027
-    checked: 2026-11-07
+    checked: 2026-12-26
     status: tracked
-    next_edition: 2027-06-29 to 2027-07-01, Moscone West, San Francisco, US - organiser /worldsfair/2027 page now reads "JUNE 29 - JULY 1, 2027" (was recorded as ending 07-02); end-date update proposed in the issue-412 report; origin/master still reads end 2027-07-02 (2026-11-28), re-proposed in the issue-415 report
-    cfp: not open yet - page offers only a "launch, CFP and early-bird ticket updates" signup (2026-11-07); the 2026 call closed 2026-06-05, so a spring 2027 window is likely (inference)
+    next_edition: 2027-06-29 to 2027-07-01, Moscone West, San Francisco, US - reconfirmed on the organiser page 2026-12-26; events.yaml on origin/master carries the same dates
+    cfp: not open yet - page still offers only a signup for CFP updates (2026-12-26); the 2026 call closed 2026-06-05, so a spring 2027 window is likely (inference)
     note: added to events.yaml on 2026-09-06
   - name: MLOps World
     url: https://mlopsworld.com/
-    checked: 2026-12-13
+    checked: 2026-12-26
     status: tracked
-    next_edition: 2027 edition signalled but undated - organiser homepage (2026-12-13) carries a "2027 Sponsorship Prospectus" link and "We'll see you in 2027", no dates or city; earlier, not announced (search 2026-11-22; one aggregator projects mid-November 2027 "from past editions", unverified); the 2026 edition (2026-11-17 to 2026-11-18, Austin, in events.yaml as mlops-world-2026) has passed
+    next_edition: 2027 edition signalled but undated - organiser homepage (2026-12-26) says "We'll see you in 2027" and links a 2027 sponsorship prospectus, no dates or city; the 2026 edition (Austin, in events.yaml as mlops-world-2026) has passed
     cfp: not open for 2027 - the 2026 cycle published no dated deadline, only a "Submit to Speak" link
   - name: Rise of AI Berlin
     url: https://riseof.ai/conference-2027/
@@ -224,18 +224,18 @@ scouted:
     cfp: none published (2026-12-19) - the 2026 call ran on Sessionize, so expect the same channel (inference)
   - name: PyCon DE & PyData
     url: https://2027.pycon.de/
-    checked: 2026-12-19
+    checked: 2026-12-26
     status: tracked
     tier: cfp-track
     next_edition: 2027-04-20 to 2027-04-22 (masterclasses 04-19, sprints 04-23 to 04-24), HCC Heidelberg, DE
-    checked_note: reconfirmed 2026-12-19 - organiser page still reads "Submit by 20 December 2026", no extension notice; flagged URGENT (closes tomorrow) in the issue-418 report, after the 7-day flag in the issue-417 report; once it closes the next window is the 2028 edition
-    cfp: opens 2026-11-04, closes 2026-12-20 - organiser key dates "4 Nov - 20 Dec 2026 Call for Proposals"; accepted talks announced 2027-02-10 (https://pycon.de/, reconfirmed 2026-10-31); flagged in the issue-410 report and as opening this week in the issue-411 report
+    checked_note: rechecked 2026-12-26 - CFP extended by the organiser (news item dated 2026-12-21, "Call for Proposals Extended to 4 January"); flagged in the issue-419 report; once it closes the next window is the 2028 edition
+    cfp: OPEN, closes 2027-01-04 23:59:59 CET, extended from 2026-12-20 (https://pycon.de/call-for-proposals/, 2026-12-26); submissions via https://pretalx.com/pyconde-2027/cfp and editable until the close; notifications 2027-02-10
   - name: EuroPython
     url: https://europython.eu/
-    checked: 2026-12-19
+    checked: 2026-12-26
     status: tracked
     tier: cfp-track
-    next_edition: 2027 still not announced (search 2026-12-19; a DjangoCon Europe organiser call lists EuroPython 2027 for July 2027 as a provisional placeholder only); 2026 ran 13-19 July, Kraków; EuroPython Society was still soliciting 2027 host proposals
+    next_edition: 2027 still not announced (search 2026-12-26; a DjangoCon Europe organiser call lists July 2027 as a placeholder only); 2026 ran 13-19 July, Kraków
     cfp: not open yet
   - name: NDC London
     url: https://ndclondon.com/
@@ -254,6 +254,52 @@ scouted:
     owner: not interested (2026-08-16)
 
   # One-off candidates.
+  - name: UNSOLVED 2027 (Vienna)
+    url: https://unsolved.how/events/2027conference
+    checked: 2026-12-26
+    status: watching
+    reason: successor to TEDAI Vienna by the same team, after the split from TED; 2027-09-29 to 2027-10-01, Hofburg, Vienna (organiser page); target 1,000 participants, TEDAI 2026 drew 1,000+ at the same venue with Hinton and Doctorow on stage; no speaker call, speakers announced from spring 2027
+    note: recommended as a feature watchlist addition in the issue-419 report, events.yaml entry on hold until the lineup
+  - name: Applied AI Conf 2027 (Berlin)
+    url: https://conference.techeurope.io/
+    checked: 2026-12-26
+    status: watching
+    reason: 'Berlin, 2027-05-25, Wilhelm Studios, one day, {Tech: Europe}; practitioner programme, 2027 speakers from Lovable, Trade Republic, Revolut and AstraZeneca; about 400 expected in 2026 (pre-event newsletter headline, unverified); speaker call open at https://conference.techeurope.io/call-for-speakers, no deadline published'
+    note: recommended as a cfp-track watchlist addition in the issue-419 report
+  - name: MunichTech EXPO Main Summit 2027
+    url: https://munichtechexpo.com/main-summit-2027
+    checked: 2026-12-26
+    status: rejected
+    reason: Munich, 2027-03-22 to 2027-03-24, Alte Kongresshalle (organiser page); claims 10,000+ attendees while its own table lists 400+ for the 2026 autumn edition (search snippet); sponsor-led expo
+  - name: GenAI Summit EU 2027 (Valencia)
+    url: https://genaisummit.eu/en/cfp/
+    checked: 2026-12-26
+    status: rejected
+    reason: Valencia, 2027-04-13 to 2027-04-14, CFP to 2027-01-31 (organiser page); 352 attendees in 2026, outside the priority hubs
+  - name: Code Europe AI 2027 (Warsaw)
+    url: https://codeeurope.pl/cfp
+    checked: 2026-12-26
+    status: rejected
+    reason: online 2027-04-21 and Warsaw 2027-04-22, CFP to 2027-03-14 (organiser page); 1,800 on-site is a target; regional developer conference
+  - name: AI Summit Europe + Big Data Conference Europe 2027 (Antwerp)
+    url: https://aisummiteurope.eu/
+    checked: 2026-12-26
+    status: rejected
+    reason: 2027-11-23 to 2027-11-26, Kinepolis Antwerp, though the page still carries Vilnius check-in text; 400+ attendees; community scale outside the priority hubs
+  - name: OpenSearchCon Europe 2027 (Berlin)
+    url: https://events.linuxfoundation.org/opensearchcon-europe/
+    checked: 2026-12-26
+    status: rejected
+    reason: Berlin, 2027-04-07 to 2027-04-08 (organiser page); single-project community conference
+  - name: Cloud Native Rejekts EU 2027 (Barcelona)
+    url: https://cloud-native.rejekts.io/
+    checked: 2026-12-26
+    status: rejected
+    reason: Barcelona, 2027-03-13 to 2027-03-14, CFP to 2027-01-03 (organiser page); community pre-event to KubeCon Europe, below the flagship bar
+  - name: Listings surfaced by title only 2026-12-26 (AI Engineering Summit Barcelona, AI Expo Europe Bucharest, Agentic AI Summit Munich)
+    checked: 2026-12-26
+    status: rejected
+    reason: aggregator or search listings, one-day, expo or franchise formats; not researched further
   - name: Physical AI Summit London 2027
     url: https://sessionize.com/physical-ai-summit-london-2027/
     checked: 2026-12-19
@@ -328,18 +374,19 @@ scouted:
     note: recommended as a cfp-track watchlist addition in the issue-404 report
   - name: PyTorch Conference Europe
     url: https://events.linuxfoundation.org/pytorch-conference-europe/
-    checked: 2026-12-13
+    checked: 2026-12-26
     status: tracked
     next_edition: 2027-04-08 to 2027-04-09, Amsterdam, NL - confirmed on the organiser page (2026-12-13, "8-9 April 2027", "Amsterdam, Netherlands"); venue Beurs van Berlage per the Sessionize call page. The first edition ran 2026-04-07 to 2026-04-08 in Paris, 600+ attendees per the PyTorch Foundation recap
-    cfp: OPEN - session CFP closes 2027-01-10 23:59 CET (organiser CFP page and https://sessionize.com/pytorch-conference-europe-2027, opened 2026-12-02); notifications 2027-02-02, schedule 2027-02-03. Separate poster call closes 2027-02-07 23:59 CET (https://sessionize.com/pytorch-conference-europe-2027-posters)
+    cfp: OPEN - session CFP closes 2027-01-10 23:59 CET (organiser CFP page and https://sessionize.com/pytorch-conference-europe-2027, reconfirmed 2026-12-26, no extension); notifications 2027-02-02, schedule 2027-02-03. Separate poster call closes 2027-02-07 23:59 CET (https://sessionize.com/pytorch-conference-europe-2027-posters, checked 2026-12-13)
     note: on the feature watchlist; 2027 edition proposed into events.yaml (pytorch-conference-europe-2027) in the issue-417 report
   - name: IASEAI '27 (International Association for Safe and Ethical AI)
     url: https://www.iaseai.org/our-programs/iaseai27
-    checked: 2026-12-19
-    checked_note: rechecked 2026-12-19 by search only - still no published IASEAI '27 submission deadline; a secondary write-up says poster submission and registration details are still to be announced; event is 7 weeks out
+    checked: 2026-12-26
+    checked_note: rechecked 2026-12-26 in a browser (the site is JS-rendered) - dates, venue and deadlines now verified on the organiser site
     status: watching
-    reason: third annual IASEAI conference, 2027-02-09 to 2027-02-12, UNESCO House, Paris - from the organiser's LinkedIn save-the-date and a press write-up; the organiser site is JS-rendered and would not fetch, so dates and deadlines are unverified. Submission portal said to open 2026-09-18 (statements of interest, proposals, new model-policy track); deadline unknown - 2026 edition's statements-of-interest deadline was late January. Direct mission fit (safety, alignment, governance) but academic/policy association format with no published attendance figure
-    note: recommended as a cfp-track watchlist addition in the issue-411 report
+    reason: third annual IASEAI conference, main conference 2027-02-09 to 02-10 and workshops 02-11 to 02-12, UNESCO House, Paris. Participation by invitation after a statement of interest. Direct mission fit (safety, alignment, governance); academic/policy association format, no published attendance figure
+    note: on the cfp-track watchlist
+    cfp: OPEN for talks only, rolling and subject to space - organiser pages give both 2027-01-08 and 2027-01-09 as the close, so treat 01-08 as the deadline; paper, workshop and model-policy calls closed 2026-10-05; statements of interest close 2027-01-15 or 01-22 (the page gives both); flagged in the issue-419 report
   - name: Peak of Data and AI 2027 (Safe Software)
     url: https://www.safe.com/press-releases/safe-software-announces-the-peak-of-data-and-ai-2027-a-premier-global-conference-in-london-uk/
     checked: 2026-11-28
@@ -380,9 +427,10 @@ scouted:
     reason: Milan, 2027-06-24, Talent Garden Calabiana, eighth edition, Italian-language; CFP to 2027-01-31 (Sessionize listing); regional community conference outside the priority hubs
   - name: Dawn Conferences 2027 (Amsterdam)
     url: https://sessionize.com/dawn-conferences-2027/
-    checked: 2026-11-22
+    checked: 2026-12-26
     status: rejected
     reason: Amsterdam, 2027-03-16 to 2027-03-19 (Sessionize listing); app/web/PHP developer conference with AI as one strand, not an AI flagship
+    checked_note: resurfaced 2026-12-26 via its Dutch AI Conference (https://aiconference.nl/, search snippet, same 16-19 March dates); assessment unchanged
   - name: HeyAI + GopherCon Europe 2027
     url: https://www.visitberlin.de/en/event/heyai-gophercon-europe-2027
     checked: 2026-11-22
@@ -483,9 +531,10 @@ scouted:
     reason: Budapest, 2027-05-10 to 2027-05-12, CFP closes 2026-10-31; regional data-management forum, below the flagship bar
   - name: AgentCon Amsterdam (Global AI Community)
     url: https://docs.globalai.community/agentcon/events.html
-    checked: 2026-10-11
+    checked: 2026-12-26
     status: rejected
     reason: provisional 2027-06-24 date, venue TBA; community meetup-tour stop, meetup scale
+    checked_note: resurfaced 2026-12-26 as a stop on the "Global AI Conference 2027" tour (https://conference.globalai.community/, search snippet); assessment unchanged
   - name: IAPP AI Governance Global Europe
     url: https://iapp.org/conference/iapp-aigg-europe
     checked: 2026-10-11
@@ -560,11 +609,11 @@ scouted:
     status: rejected
     reason: trade expo, not a curated speaking flagship - the 8,000 visitor figure spans eight co-located events and the stages are sponsor-led; same class as the already-rejected Big Data LDN and Big Data & AI World Frankfurt
   - name: AI Infrastructure Summit Berlin
-    url: https://www.we-conect.com/events/ai-infrastructure-summit-2026/
-    checked: 2026-10-04
+    url: https://www.we-conect.com/events/ai-infrastructure-summit-2027
+    checked: 2026-12-26
     status: watching
-    checked_note: rechecked 2026-10-04 - the 2026 edition has passed; no 2027 edition announced yet
-    reason: 2026-09-28 to 2026-09-29, Maritim proArte Hotel, Berlin now corroborated by several independent listings, though the organiser site is still JS-rendered and would not fetch. we.CONECT B2B summit co-located with Enterprise AI Summit, Big Data Minds and Business Intelligence Summit; editorial-vs-sponsored speaking still unconfirmed and the 2026 edition is too close to enter
+    checked_note: rechecked 2026-12-26 in a browser - 2027 edition announced, 2027-09-23 to 2027-09-24, Maritim proArte, Berlin; agenda and speakers not published, a "become a speaker" link is live with no deadline; German-language page, DACH decision-makers
+    reason: we.CONECT B2B summit co-located with sibling we.CONECT summits; editorial-vs-sponsored speaking still unconfirmed
     owner: reviewed 2026-08-16 - reopened as cfp-track candidate; confirm slot is editorial not sponsored before approaching, and target the 2027 edition
   - name: AI_dev - Open Source GenAI & ML Summit Europe
     url: https://events.linuxfoundation.org/ai-dev-europe/
@@ -573,9 +622,10 @@ scouted:
     reason: Linux Foundation folded the standalone AI_dev brand into the Open Source Summit programme in its 2026 events announcement; last European edition ran August 2025 in Amsterdam and no successor is scheduled
   - name: Academic ML systems venues (MLSys, IEEE SaTML)
     url: https://mlsys.org/
-    checked: 2026-09-06
+    checked: 2026-12-26
     status: rejected
     reason: peer-reviewed paper venues, not speaking flagships; out of scope under the fit rules
+    checked_note: 2026-12-26 - MLSys 2027 is in events.yaml; organiser now gives 2027-06-21 to 2027-06-25, Hyatt Regency Bellevue, US, paper deadline 2026-10-30 (passed); field updates proposed in the issue-419 report
   - name: CogX
     url: https://cogx.co/
     checked: 2026-08-15
@@ -626,10 +676,10 @@ scouted:
     reason: fourth edition announced for April 2027 in Münster with a self-reported ~17,000 participants, 6 stages and 350+ speakers; still celebrity-skewed German headliners, so tier remains unclear
   - name: AI Summit Barcelona
     url: https://aisummitbarcelona.com/
-    checked: 2026-09-27
+    checked: 2026-12-26
     status: watching
-    checked_note: rechecked 2026-09-27 - the 2026 edition has passed and the site says "see you next year" with no 2027 dates
-    reason: 2026 edition ran 2026-09-22 to 2026-09-23, WTC Barcelona, self-claimed ~10k target (own marketing, unverified); early edition; keep watching until a 2027 edition and scale/lineup are proven
+    checked_note: rechecked 2026-12-26 - 2027 edition announced, 2027-10-14 to 2027-10-15, CCIB, Barcelona; speaker waiting list only, plus guaranteed slots sold in partner packages (https://aisummitbarcelona.com/speakers)
+    reason: scale and lineup now credible (an attendee account puts 2026 above 10,000; Nvidia, OpenAI, Google Cloud and Anthropic speakers), but stage slots are sold with partner packages and one attendee review calls the content vendor pitches; keep watching for an editorial call
   - name: NDC AI Oslo
     checked: 2026-11-14
     status: watching
